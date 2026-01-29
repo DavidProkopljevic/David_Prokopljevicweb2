@@ -20,7 +20,7 @@
 	}
 body {
     margin: 0;
-    background-image: url("../../Downloads/pozadina1.jpg.jpg");
+    background-image: url("pozadina1.jpg.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -71,3 +71,4 @@ nav {
     color: white;
     margin-top: 30px;
 }
+
